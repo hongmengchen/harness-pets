@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>砚青 · 助手</title>
+<path d="M64 123C58 116 40 119 31 105Q22 107 13 99Q21 97 22 91Q3 84 3 64Q12 70 20 65Q7 59 9 39Q18 49 32 44L64 26" fill="#082339"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M64 123C58 116 40 119 31 105Q22 107 13 99Q21 97 22 91Q3 84 3 64Q12 70 20 65Q7 59 9 39Q18 49 32 44L64 26" fill="#082339"/>
+</g>
+<path d="M40 50Q41 31 55 21Q65 15 56 2Q85 4 85 30L83 59Z" fill="#082339"/>
+<path d="M14 52Q27 59 34 47L42 48L64 76V116Q60 111 46 109Q51 108 51 105Q27 104 22 85Q11 81 9 71Q24 76 28 63Q18 61 14 52Z" fill="#087578"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M14 52Q27 59 34 47L42 48L64 76V116Q60 111 46 109Q51 108 51 105Q27 104 22 85Q11 81 9 71Q24 76 28 63Q18 61 14 52Z" fill="#087578"/>
+</g>
+<path d="M49 43Q46 33 59 24Q69 15 63 6Q79 13 75 29Q68 42 64 59Z" fill="#087578"/>
+<path d="M39 54C34 36 15 44 13 28Q13 22 20 25Q24 28 29 28C22 14 34 2 40 4C45 6 34 15 40 23Q44 21 46 16C50 10 57 16 52 24L46 32Q45 35 51 46Q54 56 39 54Z" fill="#FFBE3D" stroke="#082339" stroke-width="3.6" stroke-linejoin="round"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M39 54C34 36 15 44 13 28Q13 22 20 25Q24 28 29 28C22 14 34 2 40 4C45 6 34 15 40 23Q44 21 46 16C50 10 57 16 52 24L46 32Q45 35 51 46Q54 56 39 54Z" fill="#FFBE3D" stroke="#082339" stroke-width="3.6" stroke-linejoin="round"/>
+</g>
+<path d="M64 61Q83 34 105 49Q98 57 104 64L111 70L102 75Q99 104 64 108Q29 104 26 75L17 70L24 64Q30 57 23 49Q45 34 64 61Z" fill="#26D4B8" stroke="#082339" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M32 59Q54 59 58 81Q32 84 32 59Z" fill="#FFFFFF" stroke="#082339" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M39 63Q47 63 53 71Q53 81 45 78Q38 75 39 63Z" fill="#FFBE3D"/>
+<path d="M43 64Q49 65 52 70Q52 77 48 77Q42 76 43 64Z" fill="#082339"/>
+<path d="M26 43C33 52 47 46 58 63Q61 69 56 70Q46 60 36 59Q24 58 26 43Z" fill="#93F6DC" stroke="#082339" stroke-width="2.8" stroke-linejoin="round"/>
+<circle fill="#FFFFFF" cx="46" cy="68" r="1.65"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M32 59Q54 59 58 81Q32 84 32 59Z" fill="#FFFFFF" stroke="#082339" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M39 63Q47 63 53 71Q53 81 45 78Q38 75 39 63Z" fill="#FFBE3D"/>
+<path d="M43 64Q49 65 52 70Q52 77 48 77Q42 76 43 64Z" fill="#082339"/>
+<path d="M26 43C33 52 47 46 58 63Q61 69 56 70Q46 60 36 59Q24 58 26 43Z" fill="#93F6DC" stroke="#082339" stroke-width="2.8" stroke-linejoin="round"/>
+<circle fill="#FFFFFF" cx="46" cy="68" r="1.65"/>
+</g>
+<path d="M64 75C53 75 48 84 39 85C39 100 50 100 57 106Q64 111 71 106C78 100 89 100 89 85C80 84 75 75 64 75Z" fill="#FFF0C5" stroke="#082339" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M53 86Q58 84 60 91Q54 92 53 86Z" fill="#082339"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M53 86Q58 84 60 91Q54 92 53 86Z" fill="#082339"/>
+</g>
+<path d="M46 91Q52 99 64 95Q76 99 82 91Q78 101 64 98Q50 101 46 91Z" fill="#082339"/>
+<path d="M49 86C37 72 24 95 16 84Q12 79 18 75C5 73 3 93 22 94C33 95 37 85 46 91Q52 93 49 86Z" fill="#FFBE3D" stroke="#082339" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M49 86C37 72 24 95 16 84Q12 79 18 75C5 73 3 93 22 94C33 95 37 85 46 91Q52 93 49 86Z" fill="#FFBE3D" stroke="#082339" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>

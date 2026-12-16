@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>砚青 · 小尺寸</title>
+<path d="M64 123C58 116 40 119 31 105Q22 107 13 99Q21 97 22 91Q3 84 3 64Q12 70 20 65Q7 59 9 39Q18 49 32 44L64 26" fill="#082339"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M64 123C58 116 40 119 31 105Q22 107 13 99Q21 97 22 91Q3 84 3 64Q12 70 20 65Q7 59 9 39Q18 49 32 44L64 26" fill="#082339"/>
+</g>
+<path d="M42 44Q42 32 55 23Q65 16 59 7Q82 11 82 35V90H43Z" fill="#082339"/>
+<path d="M32 48Q31 39 18 36C7 33 8 20 17 22L24 24Q21 12 28 6Q39 -1 38 16L40 22L46 16C53 11 61 19 54 27L47 35L52 46Z" fill="#FFBE3D" stroke="#082339" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M32 48Q31 39 18 36C7 33 8 20 17 22L24 24Q21 12 28 6Q39 -1 38 16L40 22L46 16C53 11 61 19 54 27L47 35L52 46Z" fill="#FFBE3D" stroke="#082339" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<path d="M64 55Q44 30 18 40Q20 53 25 61L14 71L24 83Q35 110 64 114Q93 110 104 83L114 71L103 61Q108 53 110 40Q84 30 64 55Z" fill="#26D4B8" stroke="#082339" stroke-width="5" stroke-linejoin="round"/>
+<path d="M27 54Q49 51 55 77Q28 81 27 54Z" fill="#082339"/>
+<path d="M31 59Q33 73 48 73Q39 69 40 61Z" fill="#FFF0C5"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M27 54Q49 51 55 77Q28 81 27 54Z" fill="#082339"/>
+<path d="M31 59Q33 73 48 73Q39 69 40 61Z" fill="#FFF0C5"/>
+</g>
+<path d="M35 88Q47 77 64 77Q81 77 93 88Q82 107 64 107Q46 107 35 88Z" fill="#FFF0C5"/>
+<path d="M48 85Q57 83 58 94Q49 95 48 85Z" fill="#082339"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M48 85Q57 83 58 94Q49 95 48 85Z" fill="#082339"/>
+</g>
+<path d="M44 86C29 69 16 96 12 75C-1 87 11 101 28 93Q35 88 44 95Z" fill="#FFBE3D" stroke="#082339" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path d="M44 86C29 69 16 96 12 75C-1 87 11 101 28 93Q35 88 44 95Z" fill="#FFBE3D" stroke="#082339" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>
