@@ -10,6 +10,8 @@ Reusable desktop companions and avatars for Harness Desk and other apps.
 
 [动作清单](pets/yanqing/character/manifest.json) · [透明图集](pets/yanqing/character/yanqing-v2.png) · [头像与图标](pets/yanqing/icons)
 
+[月下砚青插画](pets/yanqing/artwork/moonlit/README.md) · 山水风格的透明图和独立动态版本
+
 ### 使用
 
 ```sh
