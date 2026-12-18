@@ -12,6 +12,8 @@ Reusable desktop companions and avatars for Harness Desk and other apps.
 
 [月下砚青插画](pets/yanqing/artwork/moonlit/README.md) · 山水风格的透明图和独立动态版本
 
+[日月双境角色设定](pets/yanqing/artwork/sun-moon/README.md) · 逐日与望月的透明原稿、姿态坐标和对照页生成工具
+
 ### 使用
 
 ```sh
